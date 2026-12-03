@@ -1,6 +1,6 @@
 cask "lf-git" do
-  version "0.7.0"
-  sha256 "a23792040d6f23e7006679dc536c68cdd0f8a54bab34bc4e5b9131629a891d15"
+  version "0.8.0"
+  sha256 "ad3d7c28f15797c0f1514e1d8421ce8719b8a974c0dd681ddf89890edb8b4bd6"
 
   url "https://github.com/alifu/LF-Git/releases/download/v#{version}/LF-Git.zip"
   name "LF-Git"

@@ -1,6 +1,6 @@
 cask "papan" do
-  version "0.0.1-alpha-1"
-  sha256 "021ba6c84b8cf9b6889ccf725f07b906c18c5a7aadc7172f13a0437be9fe66e0"
+  version "0.1.0"
+  sha256 "f97b8d577cdc76daf650cbcb5d6ec664977a277d7498e8675fadffa65df12c53"
 
   url "https://github.com/alifu/papan/releases/download/v#{version}/Papan.zip"
   name "Papan"

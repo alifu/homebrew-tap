@@ -1,6 +1,6 @@
 cask "lf-paper" do
-  version "1.2.0"
-  sha256 "0619b6c1ebace79c176d817cc784196e3fcb42f6483487f07fb4f9368c0b86ba"
+  version "1.2.1"
+  sha256 "84ed74ae0c1a750b7301f0715c964e0a3b224dd1813b619da6cd3319933e9c2b"
 
   url "https://github.com/alifu/LF-Paper/releases/download/#{version}/LF-Paper.zip"
   name "LF-Paper"
